@@ -1,9 +1,17 @@
+<div align=center>
+
 # classifier.js
 
 ![Open Source Love](https://badges.frapsoft.com/os/mit/mit.svg?v=102)
-![version](https://img.shields.io/badge/version-1.0.4-blue)
+![version](https://img.shields.io/github/package-json/v/NathanFirmo/classifier.js)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+[![CD](https://github.com/NathanFirmo/classifier.js/actions/workflows/cd.yml/badge.svg)](https://github.com/NathanFirmo/classifier.js/actions/workflows/cd.yml)
 
-:robot: Natural language processing with Javascript
+:robot: An library for natural language processing with JavaScript
+
+<img src="https://user-images.githubusercontent.com/79997705/189793574-ee73d2eb-2574-43f0-b464-541049d3a40d.png" width="550px" heigth="550px">
+
+</div>
 
 ## Table of Contents
 - [Instalation](#Instalation)
@@ -105,3 +113,5 @@ classifier.fromJSON('myFolder/savedClassifier.json')
 # Or simply
 classifier.fromJSON('savedClassifier.json')
 ~~~
+
+
